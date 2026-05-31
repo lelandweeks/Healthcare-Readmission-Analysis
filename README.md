@@ -15,11 +15,20 @@ This project investigates whether 30-day hospital readmission can be predicted f
 DSCI-521-Project/
 ├── README.md
 ├── notebooks/
-│   ├── project-proposal.ipynb       # Phase 1 proposal and initial EDA
-│   └── project-report.ipynb         # Phase 2 full analysis, modeling, and results
-└── data/
-    └── raw/
-        └── healthcare_patient_journey.csv   # Source dataset (3,000 records, 15 columns)
+│   ├── project-proposal.ipynb              # Phase 1 proposal and initial EDA
+│   └── project-report.ipynb                # Phase 2 full analysis, modeling, and results
+├── data/
+│   └── raw/
+│       └── healthcare_patient_journey.csv  # Source dataset (3,000 records, 15 columns)
+├── docs/
+│   ├── Project_Proposal.docx
+│   ├── Project_Report.pdf
+│   ├── Project_Report.pptx
+│   └── Project_Report.mp4
+└── outputs/
+    ├── figures/                            # All exported visualizations (PNG)
+    └── results/
+        └── summary_statistics.xlsx
 ```
 
 
@@ -27,7 +36,7 @@ DSCI-521-Project/
 1. Clone or download this repository
 2. Install required dependencies:
 ```bash
-pip install pandas numpy matplotlib seaborn scikit-learn
+pip install pandas numpy matplotlib scikit-learn
 ```
 3. Launch Jupyter:
 ```bash
